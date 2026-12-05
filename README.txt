@@ -26,7 +26,7 @@ DATOS CONFIGURADOS (editar en index.html, bloque CONFIG, cerca del final)
 - Fecha: 19 de diciembre de 2026, 3:00 p. m. (Guatemala)
 - Lugar: Restaurante Rosy, una cuadra abajo de la Municipalidad de Palín, Escuintla
 - WhatsApp: 50249142596
-- Video YouTube: https://www.youtube.com/shorts/VH4vM0-sVPQ
+- Video YouTube: https://www.youtube.com/shorts/rU-dxLIEw6o
 - OPCIONALES (vacíos = no se muestran): dressCode (código de vestimenta) y schedule (programa del día).
 
 PUBLICACIÓN GRATUITA CON GITHUB PAGES
