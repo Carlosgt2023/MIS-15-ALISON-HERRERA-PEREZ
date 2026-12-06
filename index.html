@@ -545,15 +545,15 @@
 
     /* ---------- Enlaces ---------- */
     const addrQ = encodeURIComponent(CONFIG.address);
-    $("#maps-button").href = "https://www.google.com/maps/search/?api=1&query=" + addrQ;
-    $("#waze-button").href = "https://waze.com/ul?q=" + addrQ + "&navigate=yes";
+    $("#maps-button").href = "https://maps.app.goo.gl/6LSaJGkYCacdb9bY7";
+    $("#waze-button").href = "https://ul.waze.com/ul?venue_id=176488592.1764885920.20242249&overview=yes&utm_campaign=live_map&utm_source=waze_website&utm_medium=lm_share_location";
     const startUTC = new Date(CONFIG.dateTimeISO);
 
     /* Mapa incrustado (carga diferida) */
     const mapBox = $("#map-box");
     new IntersectionObserver((es, o) => {
       if (es[0].isIntersecting) {
-        mapBox.innerHTML = '<iframe title="Mapa del lugar de la celebración" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=' + addrQ + '&output=embed"></iframe>';
+        mapBox.innerHTML = '<iframe title="Mapa del lugar de la celebración" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=14.403798,-90.6998168&z=17&output=embed"></iframe>';
         o.disconnect();
       }
     }, {rootMargin: "300px"}).observe(mapBox);
